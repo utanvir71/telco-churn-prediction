@@ -21,9 +21,8 @@ This project provides an end-to-end machine learning pipeline for predicting cus
 ---
 
 ## 📁 Project Structure
-
+```
 churn-prediction/
-│
 ├── app/
 │ └── streamlit_app.py # Streamlit UI
 │
@@ -31,8 +30,11 @@ churn-prediction/
 │ └── telco_churn.csv # Dataset
 │
 ├── models/
-│ └── model.pkl # Saved model (ignored by Git)
+│ ├── model.pkl # Saved model (ignored by Git)
 │ └── scaler.pkl # Saved StandardScaler (ignored)
+│
+├── notebooks/
+│ └── churn_eda.ipynb # EDA notebook
 │
 ├── src/
 │ ├── data_loader.py
@@ -45,7 +47,7 @@ churn-prediction/
 ├── run.py # Full pipeline runner
 ├── requirements.txt
 └── README.md
-
+```
 
 ---
 
