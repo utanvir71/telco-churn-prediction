@@ -1,0 +1,21 @@
+# Python cache and compiled files
+__pycache__/
+
+# Virtual environment folder (your case)
+ml-project/
+
+# Environment variables
+.env/
+*.env
+
+# Jupyter notebooks and checkpoints
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+
+# VS Code configs (optional)
+.vscode/
+
+# Ignore model and dataset files
+models/*.pkl
